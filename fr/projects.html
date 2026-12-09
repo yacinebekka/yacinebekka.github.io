@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio &amp; ressources &middot; Yacine Bekka</title>
+<meta name="description" content="Projets de Yacine Bekka : un cadre pour les evals de systèmes LLM en déploiement, un agent Yahtzee et son rapport, un pricer d&#39;options et un serveur proxy.">
+<link rel="canonical" href="https://yacinebekka.github.io/fr/projects.html">
+<link rel="alternate" hreflang="fr" href="https://yacinebekka.github.io/fr/projects.html">
+<link rel="alternate" hreflang="en" href="https://yacinebekka.github.io/projects.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio &amp; ressources · Yacine Bekka">
+<meta property="og:description" content="Projets de Yacine Bekka : un cadre pour les evals de systèmes LLM en déploiement, un agent Yahtzee et son rapport, un pricer d&#39;options et un serveur proxy.">
+<meta property="og:url" content="https://yacinebekka.github.io/fr/projects.html">
+<meta property="og:image" content="https://yacinebekka.github.io/profile.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@y_bekka">
+<meta name="twitter:title" content="Portfolio &amp; ressources · Yacine Bekka">
+<meta name="twitter:description" content="Projets de Yacine Bekka : un cadre pour les evals de systèmes LLM en déploiement, un agent Yahtzee et son rapport, un pricer d&#39;options et un serveur proxy.">
+<meta name="twitter:image" content="https://yacinebekka.github.io/profile.jpg">
+<link rel="stylesheet" href="../retro.css">
+<!-- KaTeX (math). Renders client-side; nothing to install. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+
+</head>
+<body>
+
+<table class="page" cellpadding="6" cellspacing="4">
+<colgroup><col class="col-nav"><col class="col-main"></colgroup>
+<tbody>
+  <tr>
+    <td class="masthead" colspan="2">
+
+<pre class="term"><span class="prompt">$</span> whoami
+<span class="out">&gt; <a href="../fr/index.html">yacine bekka</a>, data scientist indépendant, France</span>
+<span class="prompt">$</span> cat /etc/motd
+<span class="out">&gt; data science, avec un focus actuel sur les evals de systèmes LLM</span>
+<span class="prompt">$</span> ls ~/
+<span class="out">&gt; <a href="../fr/about.html">about/</a>   <a href="../blog.html">blog/</a>   <a href="../fr/projects.html">portfolio/</a>   <a href="../fr/contact.html">contact/</a></span>
+<span class="prompt">$</span> <span class="cursor">_</span></pre>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="nav" valign="top">
+      <p class="navhd">Navigation</p>
+      <ul>
+        
+          
+        
+        
+          <li><a href="../fr/index.html">Accueil</a></li>
+        
+          <li><a href="../blog.html">Blog</a></li>
+        
+          <li class="here"><span>Portfolio</span></li>
+          
+        
+          <li><a href="../fr/about.html">À propos</a></li>
+        
+          <li><a href="../fr/contact.html">Contact</a></li>
+        
+      </ul>
+      <p class="navhd">Ailleurs</p>
+      <ul>
+        <li><a href="https://github.com/yacinebekka">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/yacine-bekka/">LinkedIn</a></li>
+        <li><a href="https://x.com/y_bekka">X</a></li>
+        <li><a href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw">YouTube</a></li>
+      </ul>
+      
+      <p class="navhd">Langue</p>
+      <p class="lang-toggle">
+        
+          <span class="here">FR</span> &middot; <a href="../projects.html">EN</a>
+        
+      </p>
+      
+    </td>
+
+    <td class="main" valign="top">
+      <p class="lang-toggle lang-top"><span class="here">FR</span> &middot; <a href="../projects.html">EN</a></p>
+      
+<h1>Portfolio &amp; ressources</h1>
+
+<h2>Projets</h2>
+<p><strong>Which Factor of a Compound LLM System Matters? Deployment-Side Evals with a Judge and a Human Audit</strong></p>
+<p>Un cadre pour trouver quel facteur d&rsquo;un système LLM composé, comme le modèle, le prompt ou le retriever, change la qualité de la sortie. Un juge LLM note chaque configuration, des annotateurs notent un audit aléatoire des tâches, et la Factor Table donne chaque effet principal et chaque interaction avec le biais du juge.</p>
+<ul>
+<li><strong>Statut :</strong> preprint. Auteur unique.</li>
+<li><strong>Méthode :</strong> Prediction-Powered Inference avec l&rsquo;ANOVA factorielle classique, avec la tâche comme unité statistique. L&rsquo;estimateur est classique. Le papier l&rsquo;adapte aux grilles factorielles et à la planification d&rsquo;une étude.</li>
+<li><strong>Preuves :</strong> deux benchmarks publics avec notes humaines, Attributed QA et une grille de résumé d&rsquo;articles de presse. Pas un système en production.</li>
+<li><strong>Assistant IA :</strong> un assistant IA a servi à préparer le papier, et le papier le dit.</li>
+</ul>
+<p><a href="https://zenodo.org/records/24869690">Preprint</a> · <a href="https://github.com/yacinebekka/deployment-side-evals">Code</a> · <a href="https://github.com/yacinebekka/ppi-datasets">Données</a></p>
+<p><strong>Agent Yahtzee.</strong> Un agent Monte Carlo Tree Search qui joue au Yahtzee, entièrement côté client. Modes adversaire et assistant. Le rapport technique modélise le jeu comme un processus de décision markovien et teste deux réglages de l&rsquo;agent avec une expérience factorielle et une analyse de puissance.</p>
+<p><a href="https://yacinebekka.github.io/YathzeeMCTSAgent/">Jouer</a> · <a href="../TR%20-%20Yahtzee%20MCTS.html">Rapport</a> · <a href="https://github.com/yacinebekka/YathzeeMCTSAgent">Code (JS)</a></p>
+<p><strong>Pricer d&rsquo;options.</strong> Un moteur de pricing CRR par arbre binomial pour options européennes et américaines (call et put) sur actions, indices, devises et futures. Une version web interactive tourne entièrement dans le navigateur, avec quelques tests de référence contre Hull et Black-Scholes.</p>
+<p><a href="../option-pricer/">Pricer en ligne</a> · <a href="https://github.com/yacinebekka/option-pricer">Code (Python)</a></p>
+<p><strong>TS Proxy.</strong> Un serveur proxy HTTP/HTTPS/SOCKS5 avec des fonctionnalités additionnelles : listes blanches et noires, et contre-mesures basiques contre les attaques DDoS.</p>
+<p><a href="https://github.com/yacinebekka/ts_proxy">Code source</a></p>
+<h2>Ressources &amp; code</h2>
+<ul>
+<li><a href="https://github.com/yacinebekka/deployment-side-evals">deployment-side-evals</a> : la bibliothèque de la Factor Table et les vérifications par simulation du papier (Python)</li>
+<li><a href="https://github.com/yacinebekka/ppi-datasets">ppi-datasets</a> : les données de benchmark utilisées dans le papier</li>
+<li><a href="https://github.com/yacinebekka/YathzeeMCTSAgent">YathzeeMCTSAgent</a> : l&rsquo;agent et l&rsquo;application web (JavaScript)</li>
+<li><a href="https://github.com/yacinebekka/yahtzee_mdp">yahtzee_mdp</a> : le moteur et le MCTS côté recherche (Python)</li>
+<li><a href="https://github.com/yacinebekka/option-pricer">option-pricer</a> : moteur de pricing binomial (Python)</li>
+<li><a href="https://github.com/yacinebekka/statistics">statistics</a> : bibliothèque de tests statistiques faite maison</li>
+<li><a href="https://github.com/yacinebekka/ts_proxy">ts_proxy</a> : proxy HTTP/HTTPS/SOCKS5</li>
+<li><a href="../TR%20-%20Yahtzee%20MCTS.html">Rapport technique : Yahtzee MCTS</a></li>
+</ul>
+
+    </td>
+  </tr>
+
+  <tr>
+    <td class="foot" colspan="2">
+      
+        Mise &agrave; jour&nbsp;: 2026 &middot; &copy; 2022&ndash;2026 Yacine Bekka
+      
+    </td>
+  </tr>
+
+</tbody></table>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (typeof renderMathInElement === "function") {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "$",  right: "$",  display: false}
+      ],
+      ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"],
+      throwOnError: false
+    });
+  }
+});
+</script>
+
+</body>
+</html>

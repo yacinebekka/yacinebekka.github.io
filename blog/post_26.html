@@ -3,7 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>C&#39;est quoi un data manager ? &mdash; Yacine Bekka</title>
+<title>C&#39;est quoi un data manager ? &middot; Yacine Bekka</title>
+<meta name="description" content="Post de 2023 par Yacine Bekka, dans les archives sur la qualité des données.">
+<link rel="canonical" href="https://yacinebekka.github.io/blog/post_26.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="C&#39;est quoi un data manager ? · Yacine Bekka">
+<meta property="og:description" content="Post de 2023 par Yacine Bekka, dans les archives sur la qualité des données.">
+<meta property="og:url" content="https://yacinebekka.github.io/blog/post_26.html">
+<meta property="og:image" content="https://yacinebekka.github.io/profile.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@y_bekka">
+<meta name="twitter:title" content="C&#39;est quoi un data manager ? · Yacine Bekka">
+<meta name="twitter:description" content="Post de 2023 par Yacine Bekka, dans les archives sur la qualité des données.">
+<meta name="twitter:image" content="https://yacinebekka.github.io/profile.jpg">
 <link rel="stylesheet" href="../retro.css">
 <!-- KaTeX (math). Renders client-side; nothing to install. -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -16,15 +29,15 @@
 <table class="page" cellpadding="6" cellspacing="4">
 <colgroup><col class="col-nav"><col class="col-main"></colgroup>
 <tbody>
-
   <tr>
     <td class="masthead" colspan="2">
+
 <pre class="term"><span class="prompt">$</span> whoami
-<span class="out">&gt; yacine bekka</span>
+<span class="out">&gt; <a href="../fr/index.html">yacine bekka</a>, data scientist indépendant, France</span>
 <span class="prompt">$</span> cat /etc/motd
-<span class="out">&gt; carnet personnel &mdash; notes, projets, exp&eacute;rimentations</span>
+<span class="out">&gt; data science, avec un focus actuel sur les evals de systèmes LLM</span>
 <span class="prompt">$</span> ls ~/
-<span class="out">accueil/   blog/   portfolio/   contact/</span>
+<span class="out">&gt; <a href="../fr/about.html">about/</a>   <a href="../blog.html">blog/</a>   <a href="../fr/projects.html">portfolio/</a>   <a href="../fr/contact.html">contact/</a></span>
 <span class="prompt">$</span> <span class="cursor">_</span></pre>
     </td>
   </tr>
@@ -37,20 +50,23 @@
           
         
         
-          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../fr/index.html">Accueil</a></li>
         
           <li class="here"><span>Blog</span></li>
           
         
-          <li><a href="../projects.html">Portfolio</a></li>
+          <li><a href="../fr/projects.html">Portfolio</a></li>
         
-          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../fr/about.html">À propos</a></li>
+        
+          <li><a href="../fr/contact.html">Contact</a></li>
         
       </ul>
       <p class="navhd">Ailleurs</p>
       <ul>
         <li><a href="https://github.com/yacinebekka">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/yacine-bekka/">LinkedIn</a></li>
+        <li><a href="https://x.com/y_bekka">X</a></li>
         <li><a href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw">YouTube</a></li>
       </ul>
       
@@ -58,35 +74,33 @@
 
     <td class="main" valign="top">
       
-<h1>C&#39;est quoi un data manager ?</h1>
-<p class="entry-meta">Apr 27, 2023 &middot; 2 min &middot; Repost Linkedin</p>
+      <h1>C&#39;est quoi un data manager ?</h1>
+<p class="entry-meta">Apr 27, 2023 &middot; 1 min &middot; LinkedIn post</p>
 <div class="post-body">
-<p>Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-datamanager-activity-7057239484794302464-PhiJ?utm_source=share&amp;utm_medium=member_desktop</p>
-<hr />
 <p>Au fait, c&rsquo;est quoi un “data manager” ? 🤔 </p>
-<p>Laisse-moi te présenter ce rôle, un peu moins connu du grand public mais qui est pourtant présent dans toutes la plupart des entreprises avec une stratégie data !</p>
+<p>Laisse-moi te présenter ce rôle, un peu moins connu du grand public mais qui est pourtant présent dans la plupart des entreprises avec une stratégie data !</p>
 <p>Parfois appelé aussi data governance manager ou data quality manager, le data manager est responsable de la gestion des données de l&rsquo;entreprise.</p>
 <p>“Et c’est quoi la gestion des données de l’entreprise ?”</p>
 <p>Doucement j’y viens….</p>
-<p>Le but de la gestion de données c’est de faire en sorte que l’entreprise tire le meilleur parti de ses données en s’assurant qu’elles soit :</p>
+<p>Le but de la gestion de données c’est de faire en sorte que l’entreprise tire le meilleur parti de ses données en s’assurant qu’elles soient :</p>
 <ul>
 <li>
 <p>de bonne qualité</p>
 </li>
 <li>
-<p>accessible aux bonne personnes</p>
+<p>accessibles aux bonnes personnes</p>
 </li>
 <li>
-<p>au bons endroits</p>
+<p>aux bons endroits</p>
 </li>
 <li>
-<p>et utilisées de manière optimales</p>
+<p>et utilisées de manière optimale</p>
 </li>
 </ul>
-<p>Pour que ce soit plus concret voilà une liste de tâches qu’un data manager peut-être amener à faire :</p>
+<p>Pour que ce soit plus concret voilà une liste de tâches qu’un data manager peut être amené à faire :</p>
 <ul>
 <li>
-<p>Définir le processus de création/modification/archivage d’une données dans un référentiel</p>
+<p>Définir le processus de création/modification/archivage d’une donnée dans un référentiel</p>
 </li>
 <li>
 <p>Effectuer un audit de la qualité de données</p>
@@ -95,22 +109,25 @@
 <p>Mettre en place une démarche d’amélioration continue de la qualité des données</p>
 </li>
 <li>
-<p>Définir les rôles et responsabilité autour des données (qui est responsable de quoi pour de quelle données)</p>
+<p>Définir les rôles et responsabilités autour des données (qui est responsable de quoi pour quelles données)</p>
 </li>
 <li>
-<p>Animer un réseau de référent data au sein des différents domaines métiers</p>
+<p>Animer un réseau de référents data au sein des différents domaines métiers</p>
 </li>
 <li>
 <p>Documenter le modèle de données conceptuel</p>
 </li>
 <li>
-<p>Documenter les définitions, règles métiers, etc associées au données</p>
+<p>Documenter les définitions, règles métiers, etc associées aux données</p>
 </li>
 </ul>
 <p>C’est un acteur clé de la stratégie data d’une entreprise car il va faciliter et débloquer la création de valeur par les autres acteurs de la chaîne (data engineer, data analyst, data scientist, etc)</p>
 <p>Sans data manager, les tâches qui lui sont normalement affectées se retrouvent dispersées sur les autres acteurs qui doivent les gérer en plus de leur job…</p>
 <p>Pas top comme situation !</p>
 </div>
+
+<p class="post-source">Source&nbsp;: <a href="https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-datamanager-activity-7057239484794302464-PhiJ?utm_source=share&amp;utm_medium=member_desktop">post LinkedIn</a></p>
+
 <p class="links" style="margin-top:1.6rem">&#9664;&nbsp;<a href="../blog.html">retour au blog</a></p>
 
     </td>

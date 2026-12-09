@@ -3,7 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Option pricer — binomial tree (CRR)</title>
+<title>Option pricer: binomial tree (CRR)</title>
+<meta name="description" content="CRR binomial tree pricing for European and American options, in JavaScript in the browser. By Yacine Bekka.">
+<link rel="canonical" href="https://yacinebekka.github.io/option-pricer/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Option pricer: binomial tree (CRR)">
+<meta property="og:description" content="CRR binomial tree pricing for European and American options, in JavaScript in the browser. By Yacine Bekka.">
+<meta property="og:url" content="https://yacinebekka.github.io/option-pricer/">
+<meta property="og:image" content="https://yacinebekka.github.io/profile.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@y_bekka">
+<meta name="twitter:title" content="Option pricer: binomial tree (CRR)">
+<meta name="twitter:description" content="CRR binomial tree pricing for European and American options, in JavaScript in the browser. By Yacine Bekka.">
+<meta name="twitter:image" content="https://yacinebekka.github.io/profile.jpg">
 <link rel="stylesheet" href="../retro.css">
 <style>
   .op-form{display:grid; grid-template-columns:max-content 1fr; gap:6px 14px; max-width:560px; margin:14px 0}
@@ -46,11 +59,11 @@
   <tr>
     <td class="masthead" colspan="2">
 <pre class="term"><span class="prompt">$</span> whoami
-<span class="out">&gt; yacine bekka</span>
+<span class="out">&gt; <a href="../index.html">yacine bekka</a>, independent data scientist, France</span>
 <span class="prompt">$</span> ./option-pricer --help
-<span class="out">&gt; CRR binomial tree &mdash; european &amp; american calls/puts</span>
+<span class="out">&gt; CRR binomial tree, European and American calls and puts</span>
 <span class="prompt">$</span> ls ~/
-<span class="out">home/   blog/   portfolio/   contact/</span>
+<span class="out">&gt; <a href="../about.html">about/</a>   <a href="../blog.html">blog/</a>   <a href="../projects.html">portfolio/</a>   <a href="../contact.html">contact/</a></span>
 <span class="prompt">$</span> <span class="cursor">_</span></pre>
     </td>
   </tr>
@@ -59,10 +72,10 @@
     <td class="nav" valign="top">
       <p class="navhd">Navigation</p>
       <ul>
-        <li><a href="../index.html">&#9664;&nbsp;Accueil</a></li>
+        <li><a href="../index.html">&#9664;&nbsp;Home</a></li>
         <li><a href="../projects.html">Portfolio</a></li>
       </ul>
-      <p class="navhd">Ailleurs</p>
+      <p class="navhd">Elsewhere</p>
       <ul>
         <li><a href="https://github.com/yacinebekka/option-pricer">Code (Python)</a></li>
       </ul>
@@ -71,7 +84,7 @@
     <td class="main" valign="top">
 
 <h1>Option pricer (CRR binomial tree)</h1>
-<p class="muted">Pricing client-side, aucune dépendance serveur.</p>
+<p class="muted">Pricing in the browser, no server.</p>
 
 <form class="op-form" onsubmit="event.preventDefault(); priceFromForm()">
   <label for="oc">Option class</label>
@@ -100,14 +113,14 @@
   <div class="row"><button class="op-btn" type="submit">Compute fair value</button></div>
 </form>
 
-<div class="op-out" id="out">—</div>
+<div class="op-out" id="out">...</div>
 
 <div class="tree-wrap" id="tree-wrap">
   <div id="tree-host"></div>
   <p class="legend" id="legend"></p>
 </div>
 
-<p class="links" style="margin-top:1.6rem">&#9664;&nbsp;<a href="../projects.html">retour au portfolio</a></p>
+<p class="links" style="margin-top:1.6rem">&#9664;&nbsp;<a href="../projects.html">back to the portfolio</a></p>
 
     </td>
   </tr>
@@ -130,7 +143,7 @@
  *     u, d, p, dt,
  *     S: [t][j],        // asset prices,  t = 0..N, j = 0..t
  *     V: [t][j],        // option values
- *     early: [t][j],    // bool — true iff early exercise is strictly optimal
+ *     early: [t][j],    // bool: true iff early exercise is strictly optimal
  *   }
  */
 function buildTree(opts) {

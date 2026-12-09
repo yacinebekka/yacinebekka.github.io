@@ -3,7 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contrôle de qualité et problèmes de qualités de données &mdash; Yacine Bekka</title>
+<title>Contrôle de qualité et problèmes de qualité de données &middot; Yacine Bekka</title>
+<meta name="description" content="Post de 2023 par Yacine Bekka, dans les archives sur la qualité des données.">
+<link rel="canonical" href="https://yacinebekka.github.io/blog/post_20.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Contrôle de qualité et problèmes de qualité de données · Yacine Bekka">
+<meta property="og:description" content="Post de 2023 par Yacine Bekka, dans les archives sur la qualité des données.">
+<meta property="og:url" content="https://yacinebekka.github.io/blog/post_20.html">
+<meta property="og:image" content="https://yacinebekka.github.io/profile.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@y_bekka">
+<meta name="twitter:title" content="Contrôle de qualité et problèmes de qualité de données · Yacine Bekka">
+<meta name="twitter:description" content="Post de 2023 par Yacine Bekka, dans les archives sur la qualité des données.">
+<meta name="twitter:image" content="https://yacinebekka.github.io/profile.jpg">
 <link rel="stylesheet" href="../retro.css">
 <!-- KaTeX (math). Renders client-side; nothing to install. -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -16,15 +29,15 @@
 <table class="page" cellpadding="6" cellspacing="4">
 <colgroup><col class="col-nav"><col class="col-main"></colgroup>
 <tbody>
-
   <tr>
     <td class="masthead" colspan="2">
+
 <pre class="term"><span class="prompt">$</span> whoami
-<span class="out">&gt; yacine bekka</span>
+<span class="out">&gt; <a href="../fr/index.html">yacine bekka</a>, data scientist indépendant, France</span>
 <span class="prompt">$</span> cat /etc/motd
-<span class="out">&gt; carnet personnel &mdash; notes, projets, exp&eacute;rimentations</span>
+<span class="out">&gt; data science, avec un focus actuel sur les evals de systèmes LLM</span>
 <span class="prompt">$</span> ls ~/
-<span class="out">accueil/   blog/   portfolio/   contact/</span>
+<span class="out">&gt; <a href="../fr/about.html">about/</a>   <a href="../blog.html">blog/</a>   <a href="../fr/projects.html">portfolio/</a>   <a href="../fr/contact.html">contact/</a></span>
 <span class="prompt">$</span> <span class="cursor">_</span></pre>
     </td>
   </tr>
@@ -37,20 +50,23 @@
           
         
         
-          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../fr/index.html">Accueil</a></li>
         
           <li class="here"><span>Blog</span></li>
           
         
-          <li><a href="../projects.html">Portfolio</a></li>
+          <li><a href="../fr/projects.html">Portfolio</a></li>
         
-          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../fr/about.html">À propos</a></li>
+        
+          <li><a href="../fr/contact.html">Contact</a></li>
         
       </ul>
       <p class="navhd">Ailleurs</p>
       <ul>
         <li><a href="https://github.com/yacinebekka">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/yacine-bekka/">LinkedIn</a></li>
+        <li><a href="https://x.com/y_bekka">X</a></li>
         <li><a href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw">YouTube</a></li>
       </ul>
       
@@ -58,28 +74,29 @@
 
     <td class="main" valign="top">
       
-<h1>Contrôle de qualité et problèmes de qualités de données</h1>
-<p class="entry-meta">Apr 12, 2023 &middot; 1 min &middot; Repost Linkedin</p>
+      <h1>Contrôle de qualité et problèmes de qualité de données</h1>
+<p class="entry-meta">Apr 12, 2023 &middot; 1 min &middot; LinkedIn post</p>
 <div class="post-body">
-<p>Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_data-dataquality-qualitaezdedonnaezes-activity-7051803633595609088-qrnR?utm_source=share&amp;utm_medium=member_desktop</p>
-<hr />
 <p>Si ton process de DATA QUALITY est centré principalement sur les CONTRÔLES DE QUALITE, tu as TOUT FAUX !</p>
-<p>Ce qui importe VRAIMENT, ce sont les PROBLEME DE QUALITE des données</p>
-<p>Le nombre et la criticité des contrôles ne devraient pas être la chose sur laquelle tu te concentre le plus….</p>
+<p>Ce qui importe VRAIMENT, ce sont les PROBLEMES DE QUALITE des données</p>
+<p>Le nombre et la criticité des contrôles ne devraient pas être la chose sur laquelle tu te concentres le plus….</p>
 <p>Evidemment, tu devrais effectuer autant de contrôles que nécessaire, sinon autant que possible.</p>
-<p>Dans la plupart des cas, les contrôles de data quality ne coûte pas grand-chose (ni en temps ni en euros)</p>
-<p>A moins que tes contrôle de qualité soient très sophistiqué</p>
-<p>Ou que qu&rsquo;ils soient complètement fait à la main dans un obscur fichier Excel….</p>
+<p>Dans la plupart des cas, les contrôles de data quality ne coûtent pas grand-chose (ni en temps ni en euros)</p>
+<p>A moins que tes contrôles de qualité soient très sophistiqués</p>
+<p>Ou qu&rsquo;ils soient complètement faits à la main dans un obscur fichier Excel….</p>
 <p>Ce qui devrait être l’obsession de chaque data quality manager c’est les problèmes de qualité des données.</p>
 <p>Le nombre de problèmes et leur criticité sont beaucoup plus importants !</p>
-<p>Car c’est la résolution de ses problèmes qui va permettre une améliorations de la qualité, et non les contrôles eux-mêmes.</p>
-<p>En fin de compte, les 2 métriques qui compte vraiment pour ton processus de gestion de la qualité des données (surtout au début) sont :</p>
+<p>Car c’est la résolution de ces problèmes qui va permettre une amélioration de la qualité, et non les contrôles eux-mêmes.</p>
+<p>En fin de compte, les 2 métriques qui comptent vraiment pour ton processus de gestion de la qualité des données (surtout au début) sont :</p>
 <ul>
 <li>Les problèmes de qualité identifiés</li>
 <li>Les problèmes de qualité résolus</li>
 </ul>
 <p><img alt="" src="post_20.jpg" /></p>
 </div>
+
+<p class="post-source">Source&nbsp;: <a href="https://www.linkedin.com/posts/yacine-bekka_data-dataquality-qualitaezdedonnaezes-activity-7051803633595609088-qrnR?utm_source=share&amp;utm_medium=member_desktop">post LinkedIn</a></p>
+
 <p class="links" style="margin-top:1.6rem">&#9664;&nbsp;<a href="../blog.html">retour au blog</a></p>
 
     </td>

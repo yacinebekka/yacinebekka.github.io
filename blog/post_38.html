@@ -3,7 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>3 méthodes pour calculer un indice de qualité des données &mdash; Yacine Bekka</title>
+<title>3 méthodes pour calculer un indice de qualité des données &middot; Yacine Bekka</title>
+<meta name="description" content="Post de 2023 par Yacine Bekka, dans les archives sur la qualité des données.">
+<link rel="canonical" href="https://yacinebekka.github.io/blog/post_38.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="3 méthodes pour calculer un indice de qualité des données · Yacine Bekka">
+<meta property="og:description" content="Post de 2023 par Yacine Bekka, dans les archives sur la qualité des données.">
+<meta property="og:url" content="https://yacinebekka.github.io/blog/post_38.html">
+<meta property="og:image" content="https://yacinebekka.github.io/profile.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@y_bekka">
+<meta name="twitter:title" content="3 méthodes pour calculer un indice de qualité des données · Yacine Bekka">
+<meta name="twitter:description" content="Post de 2023 par Yacine Bekka, dans les archives sur la qualité des données.">
+<meta name="twitter:image" content="https://yacinebekka.github.io/profile.jpg">
 <link rel="stylesheet" href="../retro.css">
 <!-- KaTeX (math). Renders client-side; nothing to install. -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -16,15 +29,15 @@
 <table class="page" cellpadding="6" cellspacing="4">
 <colgroup><col class="col-nav"><col class="col-main"></colgroup>
 <tbody>
-
   <tr>
     <td class="masthead" colspan="2">
+
 <pre class="term"><span class="prompt">$</span> whoami
-<span class="out">&gt; yacine bekka</span>
+<span class="out">&gt; <a href="../fr/index.html">yacine bekka</a>, data scientist indépendant, France</span>
 <span class="prompt">$</span> cat /etc/motd
-<span class="out">&gt; carnet personnel &mdash; notes, projets, exp&eacute;rimentations</span>
+<span class="out">&gt; data science, avec un focus actuel sur les evals de systèmes LLM</span>
 <span class="prompt">$</span> ls ~/
-<span class="out">accueil/   blog/   portfolio/   contact/</span>
+<span class="out">&gt; <a href="../fr/about.html">about/</a>   <a href="../blog.html">blog/</a>   <a href="../fr/projects.html">portfolio/</a>   <a href="../fr/contact.html">contact/</a></span>
 <span class="prompt">$</span> <span class="cursor">_</span></pre>
     </td>
   </tr>
@@ -37,20 +50,23 @@
           
         
         
-          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../fr/index.html">Accueil</a></li>
         
           <li class="here"><span>Blog</span></li>
           
         
-          <li><a href="../projects.html">Portfolio</a></li>
+          <li><a href="../fr/projects.html">Portfolio</a></li>
         
-          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../fr/about.html">À propos</a></li>
+        
+          <li><a href="../fr/contact.html">Contact</a></li>
         
       </ul>
       <p class="navhd">Ailleurs</p>
       <ul>
         <li><a href="https://github.com/yacinebekka">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/yacine-bekka/">LinkedIn</a></li>
+        <li><a href="https://x.com/y_bekka">X</a></li>
         <li><a href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw">YouTube</a></li>
       </ul>
       
@@ -58,17 +74,15 @@
 
     <td class="main" valign="top">
       
-<h1>3 méthodes pour calculer un indice de qualité des données</h1>
-<p class="entry-meta">Jun 02, 2023 &middot; 1 min &middot; Repost Linkedin</p>
+      <h1>3 méthodes pour calculer un indice de qualité des données</h1>
+<p class="entry-meta">Jun 02, 2023 &middot; 1 min &middot; LinkedIn post</p>
 <div class="post-body">
-<p>Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_dataquality-datagovernance-data-activity-7070285435175858176-2WwW?utm_source=share&amp;utm_medium=member_desktop</p>
-<hr />
 <p>3 METHODES pour calculer un INDICE de DATA QUALITY !</p>
 <p>Si tu t&rsquo;intéresses à la data quality, tu vas peut-être vouloir définir un indice de qualité&hellip;</p>
 <p>C&rsquo;est une bonne façon d&rsquo;agréger les différents indicateurs de qualité pour avoir une idée de la qualité globale</p>
 <p>Je vais te partager 3 méthodes que j&rsquo;utilise pour définir et calculer un indice de data quality</p>
 <p>On va partir du postulat que tes indicateurs de qualité sont exprimés en % du nombre d&rsquo;entrées totales d&rsquo;un jeu de données</p>
-<p>• Moyenne des indicateurs (equi-pondération)</p>
+<p>• Moyenne des indicateurs (équi-pondération)</p>
 <p>Facile, tu fais la somme des indicateurs de qualité et tu divises par le nombre d&rsquo;indicateurs de qualité</p>
 <p>Problème : Toutes les anomalies ne se valent pas</p>
 <p>• Moyenne pondérée des indicateurs</p>
@@ -80,6 +94,9 @@
 <p>Si on part du principe que le standard de qualité = définition de qualité, cette méthode nous donne le % le plus représentatif.</p>
 <p>L&rsquo;inconvénient c&rsquo;est qu&rsquo;elle reste aveugle par rapport à l&rsquo;importance relative des différents contrôles&hellip;</p>
 </div>
+
+<p class="post-source">Source&nbsp;: <a href="https://www.linkedin.com/posts/yacine-bekka_dataquality-datagovernance-data-activity-7070285435175858176-2WwW?utm_source=share&amp;utm_medium=member_desktop">post LinkedIn</a></p>
+
 <p class="links" style="margin-top:1.6rem">&#9664;&nbsp;<a href="../blog.html">retour au blog</a></p>
 
     </td>

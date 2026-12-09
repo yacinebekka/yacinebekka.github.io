@@ -1,9 +1,24 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Portfolio &amp; ressources &mdash; Yacine Bekka</title>
+<title>Portfolio &amp; resources &middot; Yacine Bekka</title>
+<meta name="description" content="Projects by Yacine Bekka: a framework for deployment-side evals of LLM systems, a Yahtzee agent with its report, an option pricer and a proxy server.">
+<link rel="canonical" href="https://yacinebekka.github.io/projects.html">
+<link rel="alternate" hreflang="en" href="https://yacinebekka.github.io/projects.html">
+<link rel="alternate" hreflang="fr" href="https://yacinebekka.github.io/fr/projects.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio &amp; resources · Yacine Bekka">
+<meta property="og:description" content="Projects by Yacine Bekka: a framework for deployment-side evals of LLM systems, a Yahtzee agent with its report, an option pricer and a proxy server.">
+<meta property="og:url" content="https://yacinebekka.github.io/projects.html">
+<meta property="og:image" content="https://yacinebekka.github.io/profile.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@y_bekka">
+<meta name="twitter:title" content="Portfolio &amp; resources · Yacine Bekka">
+<meta name="twitter:description" content="Projects by Yacine Bekka: a framework for deployment-side evals of LLM systems, a Yahtzee agent with its report, an option pricer and a proxy server.">
+<meta name="twitter:image" content="https://yacinebekka.github.io/profile.jpg">
 <link rel="stylesheet" href="retro.css">
 <!-- KaTeX (math). Renders client-side; nothing to install. -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -16,15 +31,15 @@
 <table class="page" cellpadding="6" cellspacing="4">
 <colgroup><col class="col-nav"><col class="col-main"></colgroup>
 <tbody>
-
   <tr>
     <td class="masthead" colspan="2">
+
 <pre class="term"><span class="prompt">$</span> whoami
-<span class="out">&gt; yacine bekka</span>
+<span class="out">&gt; <a href="index.html">yacine bekka</a>, independent data scientist, France</span>
 <span class="prompt">$</span> cat /etc/motd
-<span class="out">&gt; carnet personnel &mdash; notes, projets, exp&eacute;rimentations</span>
+<span class="out">&gt; data science, with a current focus on evals for LLM systems</span>
 <span class="prompt">$</span> ls ~/
-<span class="out">accueil/   blog/   portfolio/   contact/</span>
+<span class="out">&gt; <a href="about.html">about/</a>   <a href="blog.html">blog/</a>   <a href="projects.html">portfolio/</a>   <a href="contact.html">contact/</a></span>
 <span class="prompt">$</span> <span class="cursor">_</span></pre>
     </td>
   </tr>
@@ -37,51 +52,66 @@
           
         
         
-          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html">Home</a></li>
         
           <li><a href="blog.html">Blog</a></li>
         
           <li class="here"><span>Portfolio</span></li>
           
         
+          <li><a href="about.html">About</a></li>
+        
           <li><a href="contact.html">Contact</a></li>
         
       </ul>
-      <p class="navhd">Ailleurs</p>
+      <p class="navhd">Elsewhere</p>
       <ul>
         <li><a href="https://github.com/yacinebekka">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/yacine-bekka/">LinkedIn</a></li>
+        <li><a href="https://x.com/y_bekka">X</a></li>
         <li><a href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw">YouTube</a></li>
       </ul>
       
-      <p class="navhd">Langue</p>
+      <p class="navhd">Language</p>
       <p class="lang-toggle">
         
-          <span class="here">FR</span> &middot; <a href="en/projects.html">EN</a>
+          <span class="here">EN</span> &middot; <a href="fr/projects.html">FR</a>
         
       </p>
       
     </td>
 
     <td class="main" valign="top">
+      <p class="lang-toggle lang-top"><span class="here">EN</span> &middot; <a href="fr/projects.html">FR</a></p>
       
-<h1>Portfolio &amp; ressources</h1>
+<h1>Portfolio &amp; resources</h1>
 
-<h2>Projets</h2>
-<p><strong>Agent autonome pour le Yahtzee</strong> — un agent Monte-Carlo Tree Search qui joue au Yahtzee, entièrement côté client. Modes adversaire et assistant, plus un rapport technique complet (MDP, MCTS, plan d&rsquo;expérience &amp; statistiques).</p>
-<p><a href="https://yacinebekka.github.io/YathzeeMCTSAgent/">Jouer</a> · <a href="TR%20-%20Yahtzee%20MCTS.html">Rapport</a> · <a href="https://github.com/yacinebekka/YathzeeMCTSAgent">Code (JS)</a></p>
-<p><strong>Option pricer (binomial tree)</strong> — moteur de pricing CRR pour options européennes/américaines (call &amp; put) sur actions, indices, devises et futures. Une version web interactive tourne entièrement dans le navigateur, avec quelques tests de référence contre Hull &amp; Black-Scholes.</p>
-<p><a href="option-pricer/">Pricer en ligne</a> · <a href="https://github.com/yacinebekka/option-pricer">Code (Python)</a></p>
-<p><strong>TS Proxy</strong> — implémentation d&rsquo;un serveur de proxy HTTP/HTTPS/SOCKS5 avec des fonctionnalités additionnelles : gestion de listes blanches/noires et contre-mesures basiques contre les attaques DDoS.</p>
-<p><a href="https://github.com/yacinebekka/ts_proxy">Code source</a></p>
-<h2>Ressources &amp; code</h2>
+<h2>Projects</h2>
+<p><strong>Which Factor of a Compound LLM System Matters? Deployment-Side Evals with a Judge and a Human Audit</strong></p>
+<p>A framework to find which factor of a compound LLM system, such as the model, the prompt or the retriever, changes the quality of the output. An LLM judge scores every configuration, raters score a random audit of the tasks, and the Factor Table reports each main effect and interaction with the judge&rsquo;s bias.</p>
 <ul>
-<li><a href="https://github.com/yacinebekka/YathzeeMCTSAgent">YathzeeMCTSAgent</a> — l&rsquo;agent &amp; l&rsquo;application web (JavaScript)</li>
-<li><a href="https://github.com/yacinebekka/yahtzee_mdp">yahtzee_mdp</a> — le moteur &amp; le MCTS côté recherche (Python)</li>
-<li><a href="https://github.com/yacinebekka/option-pricer">option-pricer</a> — moteur de pricing binomial (Python)</li>
-<li><a href="https://github.com/yacinebekka/statistics">statistics</a> — bibliothèque de tests statistiques faite maison</li>
-<li><a href="https://github.com/yacinebekka/ts_proxy">ts_proxy</a> — proxy HTTP/HTTPS/SOCKS5</li>
-<li><a href="TR%20-%20Yahtzee%20MCTS.html">Rapport technique — Yahtzee MCTS</a></li>
+<li><strong>Status:</strong> preprint. Sole author.</li>
+<li><strong>Method:</strong> Prediction-Powered Inference with classical factorial ANOVA, with the task as the statistical unit. The estimator is classical. The paper adapts it to factorial grids and to planning a study.</li>
+<li><strong>Evidence:</strong> two public benchmarks with human ratings, Attributed QA and a news summarization grid. Not a production system.</li>
+<li><strong>AI assistant:</strong> an AI assistant was used in preparing the paper, and the paper says so.</li>
+</ul>
+<p><a href="https://zenodo.org/records/24869690">Preprint</a> · <a href="https://github.com/yacinebekka/deployment-side-evals">Code</a> · <a href="https://github.com/yacinebekka/ppi-datasets">Data</a></p>
+<p><strong>Yahtzee agent.</strong> A Monte Carlo Tree Search agent that plays Yahtzee, fully in the browser. Adversary and assistant modes. The technical report models the game as a Markov decision process and tests two settings of the agent with a factorial experiment and a power analysis.</p>
+<p><a href="https://yacinebekka.github.io/YathzeeMCTSAgent/">Play</a> · <a href="TR%20-%20Yahtzee%20MCTS.html">Report</a> · <a href="https://github.com/yacinebekka/YathzeeMCTSAgent">Code (JS)</a></p>
+<p><strong>Option pricer.</strong> A CRR binomial tree pricing engine for European and American options (calls and puts) on stocks, indices, currencies and futures. An interactive web version runs entirely in the browser, with reference tests against Hull and Black-Scholes.</p>
+<p><a href="option-pricer/">Online pricer</a> · <a href="https://github.com/yacinebekka/option-pricer">Code (Python)</a></p>
+<p><strong>TS Proxy.</strong> An HTTP/HTTPS/SOCKS5 proxy server with extra features: allow and block lists, and basic DDoS countermeasures.</p>
+<p><a href="https://github.com/yacinebekka/ts_proxy">Source code</a></p>
+<h2>Resources &amp; code</h2>
+<ul>
+<li><a href="https://github.com/yacinebekka/deployment-side-evals">deployment-side-evals</a>: the Factor Table library and the simulation checks of the paper (Python)</li>
+<li><a href="https://github.com/yacinebekka/ppi-datasets">ppi-datasets</a>: the benchmark data used in the paper</li>
+<li><a href="https://github.com/yacinebekka/YathzeeMCTSAgent">YathzeeMCTSAgent</a>: the agent and the web app (JavaScript)</li>
+<li><a href="https://github.com/yacinebekka/yahtzee_mdp">yahtzee_mdp</a>: engine and MCTS for research (Python)</li>
+<li><a href="https://github.com/yacinebekka/option-pricer">option-pricer</a>: binomial pricing engine (Python)</li>
+<li><a href="https://github.com/yacinebekka/statistics">statistics</a>: homemade statistical test library</li>
+<li><a href="https://github.com/yacinebekka/ts_proxy">ts_proxy</a>: HTTP/HTTPS/SOCKS5 proxy</li>
+<li><a href="TR%20-%20Yahtzee%20MCTS.html">Technical report: Yahtzee MCTS</a></li>
 </ul>
 
     </td>
@@ -90,7 +120,7 @@
   <tr>
     <td class="foot" colspan="2">
       
-        Mise &agrave; jour&nbsp;: 2026 &middot; &copy; 2022&ndash;2026 Yacine Bekka
+        Updated: 2026 &middot; &copy; 2022&ndash;2026 Yacine Bekka
       
     </td>
   </tr>

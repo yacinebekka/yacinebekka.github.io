@@ -1,9 +1,22 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dealing with duplicates &mdash; Yacine Bekka</title>
+<title>Dealing with duplicates &middot; Yacine Bekka</title>
+<meta name="description" content="Post from 2023 by Yacine Bekka, from the archive on data quality.">
+<link rel="canonical" href="https://yacinebekka.github.io/blog/post_6.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dealing with duplicates · Yacine Bekka">
+<meta property="og:description" content="Post from 2023 by Yacine Bekka, from the archive on data quality.">
+<meta property="og:url" content="https://yacinebekka.github.io/blog/post_6.html">
+<meta property="og:image" content="https://yacinebekka.github.io/profile.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@y_bekka">
+<meta name="twitter:title" content="Dealing with duplicates · Yacine Bekka">
+<meta name="twitter:description" content="Post from 2023 by Yacine Bekka, from the archive on data quality.">
+<meta name="twitter:image" content="https://yacinebekka.github.io/profile.jpg">
 <link rel="stylesheet" href="../retro.css">
 <!-- KaTeX (math). Renders client-side; nothing to install. -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
@@ -16,15 +29,15 @@
 <table class="page" cellpadding="6" cellspacing="4">
 <colgroup><col class="col-nav"><col class="col-main"></colgroup>
 <tbody>
-
   <tr>
     <td class="masthead" colspan="2">
+
 <pre class="term"><span class="prompt">$</span> whoami
-<span class="out">&gt; yacine bekka</span>
+<span class="out">&gt; <a href="../index.html">yacine bekka</a>, independent data scientist, France</span>
 <span class="prompt">$</span> cat /etc/motd
-<span class="out">&gt; carnet personnel &mdash; notes, projets, exp&eacute;rimentations</span>
+<span class="out">&gt; data science, with a current focus on evals for LLM systems</span>
 <span class="prompt">$</span> ls ~/
-<span class="out">accueil/   blog/   portfolio/   contact/</span>
+<span class="out">&gt; <a href="../about.html">about/</a>   <a href="../blog.html">blog/</a>   <a href="../projects.html">portfolio/</a>   <a href="../contact.html">contact/</a></span>
 <span class="prompt">$</span> <span class="cursor">_</span></pre>
     </td>
   </tr>
@@ -37,20 +50,23 @@
           
         
         
-          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="../index.html">Home</a></li>
         
           <li class="here"><span>Blog</span></li>
           
         
           <li><a href="../projects.html">Portfolio</a></li>
         
+          <li><a href="../about.html">About</a></li>
+        
           <li><a href="../contact.html">Contact</a></li>
         
       </ul>
-      <p class="navhd">Ailleurs</p>
+      <p class="navhd">Elsewhere</p>
       <ul>
         <li><a href="https://github.com/yacinebekka">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/yacine-bekka/">LinkedIn</a></li>
+        <li><a href="https://x.com/y_bekka">X</a></li>
         <li><a href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw">YouTube</a></li>
       </ul>
       
@@ -58,14 +74,12 @@
 
     <td class="main" valign="top">
       
-<h1>Dealing with duplicates</h1>
-<p class="entry-meta">Jan 19, 2023 &middot; 2 min &middot; Repost Linkedin</p>
+      <h1>Dealing with duplicates</h1>
+<p class="entry-meta">Jan 19, 2023 &middot; 2 min &middot; LinkedIn post</p>
 <div class="post-body">
-<p>Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-duplicate-activity-7021904253229137921-NYTk?utm_source=share&amp;utm_medium=member_desktop</p>
-<hr />
-<p>We have all encountered duplicate hashtag#data in the course of our careers, let&rsquo;s see how we can deal with it ⬇️</p>
-<p>🤔 What is a duplicates</p>
-<p>In the context of enterprise hashtag#datamanagement, we can think of hashtag#duplicate data as a redundant representation of a business object (customer, invoice, material, etc.). An example with a customer referential might look like this :</p>
+<p>We have all encountered duplicate #data in the course of our careers, let&rsquo;s see how we can deal with it ⬇️</p>
+<p>🤔 What is a duplicate</p>
+<p>In the context of enterprise #datamanagement, we can think of #duplicate data as a redundant representation of a business object (customer, invoice, material, etc.). An example with a customer referential might look like this:</p>
 <p>Customer ID = 1 -&gt; Customer Name = Jane, Doe -&gt; Customer Status = Active
 Customer ID = 365 -&gt; Customer Name = Jan Doe -&gt; Customer Status = Payment Default
 Customer ID = 1455 -&gt; Customer Name = JaneDoe -&gt; Customer Status = Active</p>
@@ -76,16 +90,19 @@ Customer ID = 1455 -&gt; Customer Name = JaneDoe -&gt; Customer Status = Active<
 <p>Using a unique identifier for our business objects is the first step in properly managing duplicates. Even though the unique identifier ID does not directly prevent the creation of duplicates, it enables unique identification of records, which is a prerequisite for identifying duplicates.</p>
 <p>An efficient way to prevent duplicates is to include a &ldquo;matching&rdquo; step (which can be manual or automated) in the creation process.</p>
 <p>🪛 Correct duplicates</p>
-<p>Correcting duplicates is a complex process and requires several steps :</p>
+<p>Correcting duplicates is a complex process and requires several steps:</p>
 <ul>
 <li>Identification (match duplicate records)</li>
 <li>Grouping (cluster duplicates together)</li>
 <li>Merging (keep the fittest record)</li>
 </ul>
-<p>Depending on the data and context, you may also need to manage the transfer of other business objects linked with the deduplicated business object. Full traceability of the correction process is also a best practise.</p>
-<p>hashtag#dataquality</p>
+<p>Depending on the data and context, you may also need to manage the transfer of other business objects linked with the deduplicated business object. Full traceability of the correction process is also a best practice.</p>
+<h1>dataquality</h1>
 </div>
-<p class="links" style="margin-top:1.6rem">&#9664;&nbsp;<a href="../blog.html">retour au blog</a></p>
+
+<p class="post-source">Source: <a href="https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-duplicate-activity-7021904253229137921-NYTk?utm_source=share&amp;utm_medium=member_desktop">LinkedIn post</a></p>
+
+<p class="links" style="margin-top:1.6rem">&#9664;&nbsp;<a href="../blog.html">back to the blog</a></p>
 
     </td>
   </tr>
@@ -93,7 +110,7 @@ Customer ID = 1455 -&gt; Customer Name = JaneDoe -&gt; Customer Status = Active<
   <tr>
     <td class="foot" colspan="2">
       
-        Mise &agrave; jour&nbsp;: 2026 &middot; &copy; 2022&ndash;2026 Yacine Bekka
+        Updated: 2026 &middot; &copy; 2022&ndash;2026 Yacine Bekka
       
     </td>
   </tr>
